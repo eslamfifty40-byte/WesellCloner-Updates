@@ -1,6 +1,6 @@
 {
-  "versionCode": 425,
-  "versionName": "1.5.2-fix42",
-  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix42/WesellCloner_1.5.2_Fix42.apk",
-  "notes": "تقسيم نقطة بدء تنفيذ الخطافات وعرض إشارة الموت."
+  "versionCode": 427,
+  "versionName": "1.5.2-fix43",
+  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix43/WesellCloner_1.5.2_Fix43.apk",
+  "notes": "إصلاح أندرويد 17: تجاوز ناتيف آمن + تخفيف تهيئة الخطافات."
 }
