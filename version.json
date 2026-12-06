@@ -1,6 +1,6 @@
 {
-  "versionCode": 423,
-  "versionName": "1.5.2-fix41",
-  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix41/WesellCloner_1.5.2_Fix41.apk",
-  "notes": "تقسيم قائمة الخطافات لمعرفة القسم اللي فيه المشكلة."
+  "versionCode": 425,
+  "versionName": "1.5.2-fix42",
+  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix42/WesellCloner_1.5.2_Fix42.apk",
+  "notes": "تقسيم نقطة بدء تنفيذ الخطافات وعرض إشارة الموت."
 }
