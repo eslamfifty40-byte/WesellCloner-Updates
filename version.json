@@ -1,6 +1,6 @@
 {
-  "versionCode": 429,
-  "versionName": "1.5.9-owner",
-  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix44/WesellCloner_1.5.9-owner.apk",
-  "notes": "إصلاح أندرويد 17 — التطبيقات المستنسخة تفتح وتشتغل، إصلاح WorkManager وChrome، والإصدار ظاهر أسفل الشاشة الرئيسية"
+  "versionCode": 430,
+  "versionName": "1.5.10-owner",
+  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix45/WesellCloner_1.5.10-owner.apk",
+  "notes": "إصلاح أندرويد 17 — إصلاح ربط خدمات جوجل (يوتيوب وخدمات جوجل)، وإصلاح قائمة التطبيقات المثبتة، ومعالجة خطأ مزود AppDoctor."
 }
