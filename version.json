@@ -1,6 +1,6 @@
 {
-  "versionCode": 427,
-  "versionName": "1.5.2-fix43",
-  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix43/WesellCloner_1.5.2_Fix43.apk",
-  "notes": "إصلاح أندرويد 17: تجاوز ناتيف آمن + تخفيف تهيئة الخطافات."
+  "versionCode": 429,
+  "versionName": "1.5.9-owner",
+  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix44/WesellCloner_1.5.9-owner.apk",
+  "notes": "إصلاح أندرويد 17 — التطبيقات المستنسخة تفتح وتشتغل، إصلاح WorkManager وChrome، والإصدار ظاهر أسفل الشاشة الرئيسية"
 }
