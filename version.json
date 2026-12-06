@@ -1,6 +1,6 @@
 {
-  "versionCode": 417,
-  "versionName": "1.5.2-fix38",
-  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix38/WesellCloner_1.5.2_Fix38.apk",
-  "notes": "إصلاح أندرويد 17: تركيب الخطافات لم يعد يقتل عملية المستنسخ."
+  "versionCode": 419,
+  "versionName": "1.5.2-fix39",
+  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix39/WesellCloner_1.5.2_Fix39.apk",
+  "notes": "التتبع بقى يسجل اسم كل خطاف عشان نعرف الجاني بالاسم."
 }
