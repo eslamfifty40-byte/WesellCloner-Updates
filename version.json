@@ -1,6 +1,6 @@
 {
-  "versionCode": 415,
-  "versionName": "1.5.2-fix36",
-  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix36/WesellCloner_1.5.2_Fix36.apk",
-  "notes": "التشخيص بقى يلتقط نص الكراش نفسه جوه الرسالة."
+  "versionCode": 416,
+  "versionName": "1.5.2-fix37",
+  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix37/WesellCloner_1.5.2_Fix37.apk",
+  "notes": "التتبع بقى بيبدأ من أول لحظة ونص الكراش بيظهر من سجل أخطاء التطبيق نفسه."
 }
