@@ -1,6 +1,6 @@
 {
-  "versionCode": 414,
-  "versionName": "1.5.2-fix35",
-  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix35/WesellCloner_1.5.2_Fix35.apk",
-  "notes": "تشخيص أدق لأندرويد 17: الرسالة هتقول سبب توقف المستنسخ من سجل النظام نفسه."
+  "versionCode": 415,
+  "versionName": "1.5.2-fix36",
+  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix36/WesellCloner_1.5.2_Fix36.apk",
+  "notes": "التشخيص بقى يلتقط نص الكراش نفسه جوه الرسالة."
 }
