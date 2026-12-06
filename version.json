@@ -1,6 +1,6 @@
 {
-  "versionCode": 416,
-  "versionName": "1.5.2-fix37",
-  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix37/WesellCloner_1.5.2_Fix37.apk",
-  "notes": "التتبع بقى بيبدأ من أول لحظة ونص الكراش بيظهر من سجل أخطاء التطبيق نفسه."
+  "versionCode": 417,
+  "versionName": "1.5.2-fix38",
+  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix38/WesellCloner_1.5.2_Fix38.apk",
+  "notes": "إصلاح أندرويد 17: تركيب الخطافات لم يعد يقتل عملية المستنسخ."
 }
