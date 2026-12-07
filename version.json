@@ -1,6 +1,6 @@
 {
-  "versionCode": 432,
-  "versionName": "1.5.12-owner",
-  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix47/WesellCloner_1.5.12-owner.apk",
-  "notes": "إصلاح أندرويد 17 — تدقيق كامل لمسار تشغيل التطبيقات المستنسخة: أخطاء التشغيل لم تعد تقتل التطبيق، إصلاح سلسلة إيجاد نشاط التشغيل، والتحقق الفعلي من استبدال Instrumentation، مع تتبع تشخيصي كامل في السجل."
+  "versionCode": 433,
+  "versionName": "1.5.13-owner",
+  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix48/WesellCloner_1.5.13-owner.apk",
+  "notes": "إصلاح أندرويد 17 — منع نظام الهاتف من قتل عمليات التطبيقات المستنسخة وهي فارغة (TOO MANY EMPTY PROCS): حماية أهمية كل عملية أثناء التشغيل والانتظار، وخدمة إبقاء داخل كل عملية، وشاشة التشخيص تعرض خطوات آخر محاولة تشغيل أولاً."
 }
