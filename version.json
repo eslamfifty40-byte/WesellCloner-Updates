@@ -1,6 +1,6 @@
 {
-  "versionCode": 433,
-  "versionName": "1.5.13-owner",
-  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix48/WesellCloner_1.5.13-owner.apk",
-  "notes": "إصلاح أندرويد 17 — منع نظام الهاتف من قتل عمليات التطبيقات المستنسخة وهي فارغة (TOO MANY EMPTY PROCS): حماية أهمية كل عملية أثناء التشغيل والانتظار، وخدمة إبقاء داخل كل عملية، وشاشة التشخيص تعرض خطوات آخر محاولة تشغيل أولاً."
+  "versionCode": 434,
+  "versionName": "1.5.14-owner",
+  "apkUrl": "https://github.com/eslamfifty40-byte/WesellCloner-Updates/releases/download/fix49/WesellCloner_1.5.14-owner.apk",
+  "notes": "تحديث مبني على سجل جهازك الحاسم: إصلاح حلّ تشغيل التطبيقات المستنسخة من سجل الحزمة نفسه (Chrome كان مسجل بلا أي فلاتر تشغيل), إصلاح خطأ البثّ الأمني اللي كان بيوقع خدمات جوجل, وإصلاح هوية التطبيق للخدمات الداخلية. جرّب فتح يوتيوب وكروم وباقي التطبيقات."
 }
